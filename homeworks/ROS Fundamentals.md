@@ -8,8 +8,8 @@
 
 **Q1.** What is ROS? Why do robotics engineers use it instead of developing everything from scratch?
 
-robot operating system which is an open source framework (not an operating system)
-handles the underlying communications allowing the engineers to focus on writing robot logic that is why they use it instead of doing everythings 
+robot operating system which is an open source framework (layer above an operating system)
+handles the underlying communications allowing the engineers to focus on writing robot logic and it gives us ready tools and drivers so we save time 
 
 **Q2.** What is a ROS node? Give three examples of nodes that could exist in a mobile robot.
 
