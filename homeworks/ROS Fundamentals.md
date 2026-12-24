@@ -8,8 +8,8 @@
 
 **Q1.** What is ROS? Why do robotics engineers use it instead of developing everything from scratch?
 
-robot operating system which is an open source framework (not an operating system)
-handles the underlying communications allowing the engineers to focus on writing robot logic that is why they use it instead of doing everythings 
+robot operating system which is an open source framework (layer above an operating system)
+handles the underlying communications allowing the engineers to focus on writing robot logic and it gives us ready tools and drivers so we save time 
 
 **Q2.** What is a ROS node? Give three examples of nodes that could exist in a mobile robot.
 
@@ -99,7 +99,7 @@ c- one-off request-response (calibrations)
 
 Draw a ROS communication diagram showing the nodes, topics and direction of data flow.
 
-![Q8 Diagram](robot_ws/homeworks/images/q8.png)
+![Q08 Diagram](/homeworks/images/qt8.jpg)
 
 
 **Q9.** What is DDS, and what role does it play in ROS 2? Can two ROS 2 nodes running on different computers communicate with each other? Explain.
@@ -235,7 +235,7 @@ Services:/get_battery: ask for the battery level
 
 
 4-
-![Q15 Diagram](robot_ws/homeworks/images/q15.png)
+![Q15 Diagram](/homeworks/images/qt15.jpg)
 
 5-
 
