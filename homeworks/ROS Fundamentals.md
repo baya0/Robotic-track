@@ -99,7 +99,7 @@ c- one-off request-response (calibrations)
 
 Draw a ROS communication diagram showing the nodes, topics and direction of data flow.
 
-![Q8 Diagram](robot_ws/homeworks/images/q8.png)
+![Q8 Diagram](robot_ws/homeworks/images/q8.jpg)
 
 
 **Q9.** What is DDS, and what role does it play in ROS 2? Can two ROS 2 nodes running on different computers communicate with each other? Explain.
@@ -235,7 +235,7 @@ Services:/get_battery: ask for the battery level
 
 
 4-
-![Q15 Diagram](robot_ws/homeworks/images/q15.png)
+![Q15 Diagram](robot_ws/homeworks/images/q15.jpg)
 
 5-
 
